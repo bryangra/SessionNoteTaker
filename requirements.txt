@@ -1,0 +1,19 @@
+# SessionNoteTaker - Real-time Transcription Requirements
+
+# Build tools (install first)
+setuptools>=65.0.0
+wheel>=0.38.0
+
+# Audio Processing
+numpy>=1.24.0,<2.0.0
+sounddevice>=0.4.6
+scipy>=1.11.0
+
+# Fast Speech Recognition
+faster-whisper>=1.0.0
+
+# GUI (included with Python, but listed for reference)
+# tkinter - comes with Python
+
+# Optional: For advanced speaker diarization
+# pyannote.audio==3.1.1
